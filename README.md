@@ -58,5 +58,5 @@ StairWhey/
 
 ## 📬 Contato
 
-- GitHub: https://github.com/Kaue-Machado-04/StairWhey/tree/main
+- GitHub: https://github.com/Kaue-Machado-04
 - LinkedIn: https://br.linkedin.com/in/kau%C3%AA-machado-de-jesus-856b4622a
