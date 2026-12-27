@@ -8,7 +8,7 @@ Identificar as causas raiz dos atrasos de entrega e estruturar recomendações a
 ## 🛠️ Stack & Arquitetura
 * **Ingestão e Tratamento (Python):** `pandas`, `numpy` e integração com a API **Open-Meteo** para enriquecimento com dados históricos de precipitação, vento e temperatura.
 * **Modelagem e Qualidade (SQL Server):** View `vw_pedidos_clima` com regras de classificação de rotas (SLA), faixas de valor de pedido, variáveis climáticas e cálculo direto de atraso e possíveis extravios (`7+ dias` de atraso) via `DATEDIFF`, evitando dependência de colunas brutas com ruído.
-* **Visualização (Power BI):** Dashboard executivo em duas visões (`Resumido` e `Climática`) com filtros dinâmicos por transportadora, cidade, estado, faixa climática, faixa de valor e mês.
+* **Visualização (Power BI):** Dashboard executivo em duas visões (`Resumido` e `Climática`) com filtros dinâmicos por transportadora, cidade, estado, fatores climáticos (precipitação, vento e temperatura), faixa de valor e mês.
 
 ## 📊 Visão Geral dos Resultados
 * **Total de Pedidos:** 4.000
@@ -28,8 +28,8 @@ Identificar as causas raiz dos atrasos de entrega e estruturar recomendações a
 R. De forma generalizada, não. Embora existam pequenas oscilações associadas ao clima (chuva, vento e temperatura), o fator climático não explica o atraso por si só. Mesmo em dias sem chuva, com vento fraco e temperatura normal, o cumprimento de SLA permanece na mesma faixa padrão e atraso médio de 3 dias. O principal gargalo é **operacional / SLAs curtos**.
 
 ### 2. Qual transportadora oferece o melhor equilíbrio custo × prazo?
-* **No cenário geral:** a **MotoFlash** apresenta o melhor custo-benefício (65,6% de SLA com frete médio de **R$ 29,63**, o menor entre as quatro), seguida de perto pela **CargaForte** (65,3% de SLA, porém com o maior frete médio: **R$ 31,60**).
-* **Por região (oportunidade clara de otimização):** a melhor escolha varia conforme a praça. Em **Campinas**, a **MotoFlash** tem o melhor desempenho e ainda é subutilizada; em **Belo Horizonte**, a **LogRapida** entrega melhor eficiência. Transportadoras com pior custo-benefício ainda concentram grande volume em regiões onde não são competitivas (ex.: **ExpressSul**, com 61,8% de SLA e 1.143 pedidos).
+* **No cenário geral:** a **MotoFlash** apresenta o melhor custo-benefício (65,6% de SLA com frete médio de **R$ 29,63**, o menor entre as quatro), seguida de perto pela **CargaForte** (65,3% de SLA, porém com um alto frete médio: **R$ 31,60**).
+* **Por região (oportunidade de otimização):** a melhor escolha varia conforme a praça. Em **Campinas**, a **MotoFlash** tem o melhor desempenho e ainda é subutilizada; em **Belo Horizonte**, a **LogRapida** entrega melhor eficiência. Transportadoras com pior custo-benefício ainda concentram grande volume em regiões onde não são competitivas (ex.: **ExpressSul**, com 61,8% de SLA e 1.143 pedidos).
 
 ### 3. Em quais rotas ou faixas de valor o frete corrói a margem?
 * **Por rota:** rotas críticas (`8d+`) tendem a apresentar fretes mais elevados, seguido de rotas curtas. Entretanto, a % de frete entre as rotas é bem parecida.
