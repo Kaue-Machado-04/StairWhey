@@ -39,3 +39,15 @@ R. De forma generalizada, não. Embora existam pequenas oscilações associadas 
 ### 4. Como reduzir o atraso médio em 30%?
 1. **Recalibração de SLA:** Quando separamos os extravios do resto dos atrasos, temos 2 dias de atraso médio, independente da transportadora, rota, estado, condições climáticas e etc. Ajustar o SLA médio em **+2 dias** para alinhar a promessa de entrega à realidade operacional e estabilizar o indicador de cumprimento.
 2. **Redistribuição regional de transportadoras:** direcionar o volume de pedidos em cada estado/cidade para a transportadora com melhor relação entre SLA cumprido e custo de frete naquela praça.
+
+## 📁 Estrutura do Projeto
+
+
+
+---
+
+
+## 📬 Contato
+
+- GitHub: 
+- LinkedIn: 
