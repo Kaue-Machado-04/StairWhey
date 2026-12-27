@@ -43,15 +43,25 @@ R. De forma generalizada, não. Embora existam pequenas oscilações associadas 
 ## 📁 Estrutura do Repositório
 
 ```text
+## 📁 Estrutura do Repositório
+
+```text
 StairWhey/
 └── projeto-logistica/
     ├── BI/
     ├── SQL/
     ├── Script geração de dados/
+    ├── assets/
     ├── data/
     └── notebooks/
 ```
+## 🖼️ Telas do Dashboard
 
+### Visão Resumida
+![Visão Resumida](./projeto-logistica/assets/dashboard_resumido.png)
+
+### Visão Climática
+![Visão Climática](./projeto-logistica/assets/dashboard_analises_climaticas.png)
 
 ---
 
